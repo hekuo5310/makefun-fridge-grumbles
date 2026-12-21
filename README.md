@@ -6,6 +6,8 @@ My entry for the make.fun bounty **You Open Me Like a Book** (u-presidonut-what-
 
 > It's 2 AM. You've opened me six times hoping new food moved in. It hasn't. The pickles are starting to judge you too.
 
+The fridge has been counting, and by the sixth visit even the pickles have joined the jury.
+
 **Referral:** [make.fun/r/71xd5hep](https://make.fun/r/71xd5hep) (code `71xd5hep`)
 
 ---
